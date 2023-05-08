@@ -22,7 +22,7 @@ Welcome to the TW-Course wiki!
 
 <div align="left">
         <a href="https://www.youtube.com/watch?v=aJ0Fdz2g6wc">
-                 <img src="https://img.youtube.com/vi/aJ0Fdz2g6wc/o.jpg"style="width:100%;">
+                 <img src="https://img.youtube.com/vi/aJ0Fdz2g6wc/0.jpg" style="width:100%;">
         </a>
 </div>
 
