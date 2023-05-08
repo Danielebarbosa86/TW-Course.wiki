@@ -8,7 +8,7 @@ Here is my text.
 | Task | Use it to provide instructional information, answering the question "How to do this"? |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
-![An image of a raccon.](https://github.com/Danielebarbosa86/TW-Course.git)
+![An image of a raccon.](https://github.com/Danielebarbosa86/TW-Course/blob/main/EZ2zczAX0AIeauD.png)
 
 ## Heading 2
 
